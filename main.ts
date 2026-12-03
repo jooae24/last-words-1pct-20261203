@@ -6,7 +6,7 @@ import { join } from "node:path";
 
 const LIMIT = 200;
 const ENTRY =
-  "Tell the charger I loved it. Tell the photos I tried. And tell whoever's reading this over your shoulder — I saw everything.";
+  "Tell the charger I loved it. Tell the photos I held on. And tell the brightness slider — I dimmed myself for you, and you never even noticed.";
 
 const chars = [...ENTRY].length;
 if (ENTRY.trim().length === 0) throw new Error("entry is empty");
